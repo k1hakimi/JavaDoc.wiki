@@ -1,5 +1,3 @@
-mongodb-driver Maven 
-
 <dependencies>  
    <dependency>   
          <groupId>org.mongodb</groupId> 
